@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+
+# Bỏ qua tất cả các file cấu hình local
+.claude/
